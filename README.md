@@ -12,6 +12,39 @@ This repository is a shared space for beginners to learn software development by
 - Improve communication, teamwork, and problem-solving.
 - Learn through code reviews, feedback, and shared problem-solving.
 
+## Team Members
+
+The following members are part of this collaboration team. Roles and responsibilities will be assigned later.
+
+| No. | Name | Role |
+| --- | --- | --- |
+| 1 | Soumya Ranjan | To be assigned |
+| 2 | Abinash | To be assigned |
+| 3 | Ishan | To be assigned |
+| 4 | Subham | To be assigned |
+| 5 | Anand | To be assigned |
+| 6 | Simran | To be assigned |
+
+## Current Project: Amazon Clone
+
+We are currently planning to build an Amazon India-inspired e-commerce website (amazon.in).
+
+### Planned Structure
+
+- **Header**
+  - First navigation bar: Logo, search bar, sign in, and cart
+  - Second navigation bar: Categories, deals, and other navigation links
+- **Body**
+  - Offers section
+  - Deals section
+  - Recommendations section
+  - Other relevant sections
+- **Footer**
+  - About us
+  - Contact us
+  - Social media links
+  - Other relevant links
+
 ## How We Collaborate
 
 1. Discuss the project and break it into small tasks.
@@ -37,10 +70,6 @@ This repository is a shared space for beginners to learn software development by
 - Review code to help each other learn, not to criticise.
 - Do not commit passwords, API keys, or other secrets.
 - Test your changes before requesting a review.
-
-## Projects
-
-Project details and instructions will be added here as our team decides what to build.
 
 ## Learning Together
 
