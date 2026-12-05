@@ -7,5 +7,23 @@ Collaborators:
 5.Anand
 6.Simran
 
+Current Project: Amazon Clone(amazon.in)
+
 Collaboration Workflow
 ------------------------
+Structure:
+1.Header :
+    -1st nav bar(Logo,Search bar,Sign in,Cart)
+    -2nd nav bar(Catagory, deals, etc)
+
+2.Body :
+    -Offers section
+    -Deals section
+    -Recommendation section
+    -etc
+    
+3.footer :
+    -About us
+    -Contact us
+    -Social media links
+    -etc
