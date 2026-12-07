@@ -203,3 +203,43 @@
     font-weight: 700;
     line-height: 1;
 }
+
+
+/* Secondary Navigation Bar */
+#nav2{
+    background-color: rgb(25, 41, 68);
+    height: 40px;
+    width: 100vw;
+}
+#nav2 div{
+    display: inline-block;
+    vertical-align: middle;
+}
+/* second navbar */
+#nav2 span {
+    color: rgb(255, 255, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    padding: 20px;
+    margin: auto;
+}
+#nav2 button{
+    height: 20px;
+    width: 130px;
+    color: blue;
+    margin: auto;
+    background-color: white;
+    border-radius: 10px;
+    display: inline-block;
+}
+ul{
+    display: inline-block;
+}
+nav ul li{
+    color: rgb(255, 255, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    padding: 10px;
+    display: inline-block;
+    /* margin: auto; */
+}
