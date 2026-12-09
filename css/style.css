@@ -1,0 +1,30 @@
+/* Global Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --amazon-dark: #131921;
+    --amazon-navy: #232f3e;
+    --amazon-footer-top: #37475a;
+    --amazon-orange: #febd69;
+    --amazon-orange-hover: #f3a847;
+    --amazon-bg: #eaeded;
+    --amazon-white: #ffffff;
+    --amazon-text: #0f1111;
+    --amazon-link: #007185;
+}
+
+body {
+    background-color: var(--amazon-bg);
+    color: var(--amazon-text);
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
