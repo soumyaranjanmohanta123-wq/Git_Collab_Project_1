@@ -18,8 +18,8 @@ The following members are part of this collaboration team. Roles and responsibil
 
 | No. | Name | Role |
 | --- | --- | --- |
-| 1 | Soumya Ranjan | To be assigned |
-| 2 | Abinash | To be assigned |
+| 1 | Soumya Ranjan | Frontend |
+| 2 | Abinash | Frontent |
 | 3 | Ishan | To be assigned |
 | 4 | Subham | To be assigned |
 | 5 | Anand | To be assigned |
