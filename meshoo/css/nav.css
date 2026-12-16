@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#main_nav{
+    /* background-color: rgba(121, 121, 179, 0.747); */
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0px 5px 20px black;
+}
+#logo a img{
+    height: 100%;
+    width: 200px;
+}
+#nav_container{
+    display: flex;
+    align-items: center;
+}
+#search_container{
+    border: 1px solid black;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#search_container form{
+    display: flex;
+}
+#search_container form input{
+    height: 40px;
+    width: 50px;
+    border: none;
+    background-color: transparent;
+}
+#search{
+    /* border: none; */
+}
