@@ -15,8 +15,8 @@ Instead of keeping every project in a separate repository, each project lives in
 
 | Project | Folder | Description | Entry point |
 | --- | --- | --- | --- |
-| Amazon India UI Clone | [`amazon/`](./amazon/) | Frontend recreation inspired by Amazon.in. | [`amazon/index.html`](./amazon/index.html) |
-| Meesho UI Clone | [`meshoo/`](./meshoo/) | Frontend shopping-site UI inspired by Meesho. | [`meshoo/index.html`](./meshoo/index.html) |
+| Amazon India UI Clone | [`amazon/`](./amazon/) | Frontend recreation inspired by Amazon.in. | [Project docs](./amazon/README.md) · [`index.html`](./amazon/index.html) |
+| Meesho UI Clone | [`meshoo/`](./meshoo/) | Frontend shopping-site UI inspired by Meesho. | [Project docs](./meshoo/README.md) · [`index.html`](./meshoo/index.html) |
 
 > Folder name note: the Meesho project is currently stored in the repository as `meshoo/`. Keep using that exact path unless the folder is intentionally renamed.
 
@@ -81,7 +81,7 @@ Branch names can change as the team creates and completes tasks. Check the repos
 
 1. Choose a project folder and agree on a small task.
 2. Create an issue or communicate the task to the team.
-3. Create a feature branch from the latest `main).
+3. Create a feature branch from the latest `main`.
 4. Make changes only in the relevant project folder.
 5. Commit focused changes with clear messages.
 6. Push your branch and open a pull request targeting `main`.
