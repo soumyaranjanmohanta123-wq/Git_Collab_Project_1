@@ -114,18 +114,14 @@ Branch names can change as the team creates and completes tasks. Check the repos
 - Never commit passwords, API keys, tokens, or other secrets.
 - Avoid editing another member's work without communicating first.
 
-## Pull Request Checklist
+## Ideas for the Next Contributions
 
-Before opening a pull request, make sure you have:
+These are small, practical tasks that contributors can pick up while improving the existing projects:
 
-- [ ] Synced your branch with the latest `main`.
-- [ ] Kept changes limited to the task and the correct project folder.
-- [ ] Tested the affected page or feature in a browser.
-- [ ] Checked the browser console for errors.
-- [ ] Confirmed that images, stylesheets, scripts, and other assets load correctly.
-- [ ] Removed temporary files, debug output, and unused code.
-- [ ] Written a clear pull request title and summary, including how the change was tested.
-- [ ] Added screenshots when a UI change is easier to review visually.
+- **Amazon clone:** build the hero banner, add deal/product cards, and make the search interaction show a useful demo message.
+- **Amazon clone:** improve the secondary navigation on smaller screens and complete the footer links.
+- **Meesho clone:** polish the search bar, replace the demo action buttons with clear account/cart actions, and add a responsive navbar.
+- **Both projects:** check spacing, image sizes, hover states, and mobile layout before opening a pull request.
 
 ## Adding a New Project
 
