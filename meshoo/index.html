@@ -16,9 +16,9 @@
                     <a href="#"><img src="./assets/images/image.png" alt="logo"></a>
                 </div>
                 <div id="search_container">
-                    <form action="">
-                        <input type="button" value="submit">
-                        <input type="text" placeholder="Search by Product Code" id="searchfield">
+                    <form action="#" role="search" onsubmit="event.preventDefault()">
+                        <button type="submit" aria-label="Search products">Search</button>
+                        <input type="search" placeholder="Search by Product Code" id="searchfield" aria-label="Search by product code">
                     </form>
                 </div>
                 <div id="action_container">
