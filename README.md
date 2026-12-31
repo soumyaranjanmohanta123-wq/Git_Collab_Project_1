@@ -114,6 +114,19 @@ Branch names can change as the team creates and completes tasks. Check the repos
 - Never commit passwords, API keys, tokens, or other secrets.
 - Avoid editing another member's work without communicating first.
 
+## Pull Request Checklist
+
+Before opening a pull request, make sure you have:
+
+- [ ] Synced your branch with the latest `main`.
+- [ ] Kept changes limited to the task and the correct project folder.
+- [ ] Tested the affected page or feature in a browser.
+- [ ] Checked the browser console for errors.
+- [ ] Confirmed that images, stylesheets, scripts, and other assets load correctly.
+- [ ] Removed temporary files, debug output, and unused code.
+- [ ] Written a clear pull request title and summary, including how the change was tested.
+- [ ] Added screenshots when a UI change is easier to review visually.
+
 ## Adding a New Project
 
 1. Create a new folder at the repository root, for example `project-name/`.
